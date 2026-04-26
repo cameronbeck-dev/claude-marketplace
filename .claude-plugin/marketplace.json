@@ -1,0 +1,23 @@
+{
+  "name": "cameronbeck-dev-marketplace",
+  "owner": {
+    "name": "Cameron Beck",
+    "email": "cameron.aidan.beck@gmail.com"
+  },
+  "metadata": {
+    "description": "Personal Claude Code plugins",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "claude-orchestration",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/cameronbeck-dev/claude-config.git"
+      },
+      "description": "Personal orchestration config: Haiku orchestrator with multi-agent pipeline routing tasks to the right model for each phase.",
+      "version": "1.0.0",
+      "strict": true
+    }
+  ]
+}
